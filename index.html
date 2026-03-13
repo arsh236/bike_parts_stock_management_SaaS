@@ -1394,16 +1394,13 @@
                     <td class="hide-mobile">$${parseFloat(i.price).toFixed(2)}</td>
                     <td style="color: var(--text-dim)" class="hide-mobile">${i.supplier}</td>
                     <td>
-                        <div class="flex gap-2">
-                            <button class="btn btn-outline" style="padding: 0.4rem" onclick="editPart(${i.rowIndex})" ${state.isPlanExpired ? 'disabled' : ''}>
-                                <i class="fas fa-edit"></i>
-                            </button>
+                        <div class="flex gap-2">                            
                             <button class="btn btn-outline" style="padding: 0.4rem; color: var(--success)" 
-                                onclick="stockIn(${i.rowIndex})" title="Stock In">
+                                onclick="stockIn(${i.rowIndex})" ${state.isPlanExpired ? 'disabled' : ''} title="Stock In">
                                 <i class="fas fa-plus"></i>
                             </button>
                             <button class="btn btn-outline" style="padding:0.4rem; color: var(--warning)"
-                                onclick="stockOut(${i.rowIndex})" title="Stock Out">
+                                onclick="stockOut(${i.rowIndex})" ${state.isPlanExpired ? 'disabled' : ''} title="Stock Out">
                                 <i class="fas fa-minus"></i>
                             </button>
                             <button class="btn btn-outline" style="padding: 0.4rem; color: var(--danger)" onclick="deletePart(${i.rowIndex})" ${state.isPlanExpired ? 'disabled' : ''} title="Delete">
